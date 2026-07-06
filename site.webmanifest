@@ -1,0 +1,16 @@
+{
+  "name": "Mononofu — The Way of the Blade",
+  "short_name": "Mononofu",
+  "description": "A cinematic 3D journey through Japanese mythology.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0C0E",
+  "theme_color": "#0B0C0E",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
